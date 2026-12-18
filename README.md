@@ -11,7 +11,7 @@
 
 I’m **Anish Raj**. I build open-source tools in Python and TypeScript. Here’s a train ticket that explains why I built [Arnio](https://github.com/im-anishraj/arnio).
 
-<a href="https://arnio.site/challenge.html"><img src="./rail/ticket.png" width="100%" alt="Arnio Express reservation 0101. Passenger Anish, ID AC7, seat 17. Play the pandas merge challenge."></a>
+<a href="https://arnio.site/challenge.html"><img src="./rail/ticket-anish.png" width="100%" alt="Arnio Express reservation 0101. Passenger Anish, ID AC7, seat 17. Play the pandas merge challenge."></a>
 
 The passenger list has **Anish** (`AC7`) and **Ravi** (`ac7`). The booking system lowercases only the ticket’s ID before looking it up. It finds exactly one match.
 
