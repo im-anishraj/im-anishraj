@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=im-anishraj&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
-</p>
-
 <picture>
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./rail/midnight.png">
   <source media="(prefers-reduced-motion: reduce)" srcset="./rail/sunset.png">
@@ -9,63 +5,47 @@
   <img src="./rail/sunset.gif" width="100%" alt="Anish Raj, open-source developer in India. A passenger train crosses a river beneath the city skyline.">
 </picture>
 
-I’m **Anish Raj**. I build open-source tools in Python and TypeScript. Here’s a train ticket that explains why I built [Arnio](https://github.com/im-anishraj/arnio).
+I’m **Anish Raj**. I build open-source tools for people who work with data. I’m especially interested in bugs that leave the numbers looking right.
 
-<a href="https://arnio.site/challenge.html"><img src="./rail/ticket-anish.png" width="100%" alt="Arnio Express reservation 0101. Passenger Anish, ID AC7, seat 17. Play the pandas merge challenge."></a>
+A pandas merge can keep every row and the same sales total while moving an ₹8,000 order to the wrong customer. I built [**Arnio**](https://github.com/im-anishraj/arnio) to show which orders would change hands before you run the merge. [Try the challenge →](https://arnio.site/challenge.html)
 
-The passenger list has **Anish** (`AC7`) and **Ravi** (`ac7`). The booking system lowercases only the ticket’s ID before looking it up. It finds exactly one match.
+## Open-source contributions
+
+| Project | What I worked on | Pull request |
+| --- | --- | --- |
+| MCSManager | Fixed a path traversal bug in the file manager. | [#1949 · Merged](https://github.com/MCSManager/MCSManager/pull/1949) |
+| prompts.chat | Directed new prompts to the submission form and documented the project’s spam policy. | [#954 · Merged](https://github.com/f/prompts.chat/pull/954) |
+| NVIDIA CCCL | Added a C++ test for how parallel `std::minmax_element` handles ties and empty ranges. | [#13379 · Open](https://github.com/NVIDIA/cccl/pull/13379) |
+
+## Projects I maintain
+
+- [**Arnio**](https://github.com/im-anishraj/arnio) · Preview pandas joins and check incoming CSVs against a trusted baseline. [Read the Guard example](https://github.com/im-anishraj/arnio/releases/tag/v2.6.0)
+- [**PLUOS**](https://github.com/im-anishraj/pluos) · Write a typed program that validates JSON and compiles to a standalone executable. [Run it in your browser](https://im-anishraj.github.io/pluos/)
+- [**CampaignCue**](https://github.com/im-anishraj/instagram-comment-to-dm) · Send a private reply when someone asks for a link in an Instagram comment.
+- [**Dooma**](https://github.com/im-anishraj/dooma) · Practice timed coding interviews in your terminal, even offline.
 
 <details>
-<summary><strong>Who gets seat 17?</strong></summary>
+<summary><strong>Who gets seat 17?</strong> A one-minute puzzle about joins</summary>
 
-**Ravi.** The ticket now says `ac7`. A many-to-one check passes, the train has the same number of bookings, and Anish loses his seat.
+<img src="./rail/ticket-anish.png" width="100%" alt="Arnio Express reservation 0101 for Anish, passenger ID AC7, seat 17.">
 
-[Arnio](https://arnio.site/) compares the matches before and after the edit. It blocks the merge when a booking would change hands. [Try the challenge in your browser](https://arnio.site/challenge.html) or run the three-order demo locally.
+The passenger list contains Anish (`AC7`) and Ravi (`ac7`). The booking system lowercases only the ID on the ticket before it looks up the passenger. Exactly one record matches.
 
-```sh
-python -m pip install arnio
-python -m arnio demo
-```
+**Ravi gets the seat.** The lookup uses `ac7`. The many-to-one check passes, but the ticket has changed hands. [See how Arnio spots the swap](https://arnio.site/challenge.html).
 
 </details>
 
-### Departures
-
-<table>
-  <tr>
-    <td align="center" width="72"><img src="./rail/arnio.png" width="52" alt=""></td>
-    <td><code>01</code> &nbsp; <a href="https://github.com/im-anishraj/arnio"><strong>Arnio</strong></a><br>Preview a pandas join and see whose records would change.</td>
-  </tr>
-  <tr>
-    <td align="center" width="72"><img src="./rail/dooma.png" width="52" alt=""></td>
-    <td><code>02</code> &nbsp; <a href="https://github.com/im-anishraj/dooma"><strong>Dooma</strong></a><br>Practice a timed coding interview in your terminal, even offline.</td>
-  </tr>
-  <tr>
-    <td align="center" width="72"><img src="./rail/code2git.png" width="52" alt=""></td>
-    <td><code>03</code> &nbsp; <a href="https://github.com/im-anishraj/Code2Git"><strong>Code2Git</strong></a><br>Save accepted coding solutions to GitHub automatically.</td>
-  </tr>
-  <tr>
-    <td align="center" width="72"><img src="./rail/cue.png" width="52" alt=""></td>
-    <td><code>04</code> &nbsp; <a href="https://github.com/im-anishraj/instagram-comment-to-dm"><strong>CampaignCue</strong></a><br>Send a private reply when someone asks for a link in an Instagram comment.</td>
-  </tr>
-</table>
-
 <details>
-<summary><strong>Platform 05</strong> · An announcement in Bhojpuri</summary>
+<summary><strong>Next stop, GitHub!</strong> An announcement in Bhojpuri</summary>
 
 ```bhoj
 bola "Agila station, GitHub!"
 ```
 
-“Next stop, GitHub!” In [Bhojpuri-Lang](https://github.com/im-anishraj/bhojpuri-lang), `bola` means “say.” [Run it in the playground](https://bhojpuri-lang.vercel.app/) and change the destination.
+In [Bhojpuri-Lang](https://github.com/im-anishraj/bhojpuri-lang), `bola` means “say.” [Try changing the destination](https://bhojpuri-lang.vercel.app/).
 
 </details>
 
 ---
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/im-anishraj/">LinkedIn</a> &nbsp; · &nbsp;
-  <a href="https://github.com/im-anishraj?tab=repositories">Repos</a> &nbsp; · &nbsp;
-  <a href="./rail/midnight.gif">Night</a> &nbsp; · &nbsp;
-  <a href="./rail/sunset.gif">Sunset</a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/im-anishraj/) · [All repositories](https://github.com/im-anishraj?tab=repositories) · [Contribute to Arnio](https://github.com/im-anishraj/arnio/blob/main/CONTRIBUTING.md)
