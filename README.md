@@ -12,7 +12,6 @@ A pandas join can put an ₹8,000 order under the wrong customer without changin
 - **[CampaignCue](https://github.com/im-anishraj/instagram-comment-to-dm)** [![CampaignCue stars](https://img.shields.io/github/stars/im-anishraj/instagram-comment-to-dm?style=flat&color=gold)](https://github.com/im-anishraj/instagram-comment-to-dm/stargazers) — Send a private reply when someone asks for a link in an Instagram comment.
 - **[Dooma](https://github.com/im-anishraj/dooma)** [![Dooma stars](https://img.shields.io/github/stars/im-anishraj/dooma?style=flat&color=gold)](https://github.com/im-anishraj/dooma/stargazers) — Practice timed coding interviews offline and track your progress in the terminal.
 - **[Code2Git](https://github.com/im-anishraj/Code2Git)** [![Code2Git stars](https://img.shields.io/github/stars/im-anishraj/Code2Git?style=flat&color=gold)](https://github.com/im-anishraj/Code2Git/stargazers) — Save accepted LeetCode and GeeksforGeeks solutions to GitHub from Chrome.
-- **[Bhojpuri-Lang](https://github.com/im-anishraj/bhojpuri-lang)** [![Bhojpuri-Lang stars](https://img.shields.io/github/stars/im-anishraj/bhojpuri-lang?style=flat&color=gold)](https://github.com/im-anishraj/bhojpuri-lang/stargazers) — Learn how an interpreter works using Bhojpuri keywords and error messages.
 
 #### Contributing to
 
