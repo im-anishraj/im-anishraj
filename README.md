@@ -15,6 +15,7 @@ A pandas join can put an ₹8,000 order under the wrong customer without changin
 
 #### Contributing to
 
+- **[Floating UI](https://github.com/floating-ui/floating-ui)** [![Floating UI stars](https://img.shields.io/github/stars/floating-ui/floating-ui?style=flat&color=gold)](https://github.com/floating-ui/floating-ui/stargazers) — [Keep tooltips aligned with their targets](https://github.com/floating-ui/floating-ui/pull/3602) inside containers that use `content-visibility: auto`.
 - **[Qwen Code Docs](https://github.com/QwenLM/qwen-code-docs)** [![Qwen Code Docs stars](https://img.shields.io/github/stars/QwenLM/qwen-code-docs?style=flat&color=gold)](https://github.com/QwenLM/qwen-code-docs/stargazers) — [Preserve blog dates on Windows](https://github.com/QwenLM/qwen-code-docs/pull/386) so the sidebar shows new posts across all eight languages.
 - **[MCSManager](https://github.com/MCSManager/MCSManager)** [![MCSManager stars](https://img.shields.io/github/stars/MCSManager/MCSManager?style=flat&color=gold)](https://github.com/MCSManager/MCSManager/stargazers) — [Fixed a path traversal bug](https://github.com/MCSManager/MCSManager/pull/1949) in the file manager.
 - **[prompts.chat](https://github.com/f/prompts.chat)** [![prompts.chat stars](https://img.shields.io/github/stars/f/prompts.chat?style=flat&color=gold)](https://github.com/f/prompts.chat/stargazers) — [Added issue templates and a spam policy](https://github.com/f/prompts.chat/pull/954) to steer prompt submissions to the right place.
